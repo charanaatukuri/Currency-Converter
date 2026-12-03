@@ -1,0 +1,21 @@
+# Compiled Java files
+*.class
+
+# Log files
+*.log
+
+# Environment variables and secrets
+.env
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Local database
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Include required JAR libraries
+!lib/
+!lib/*.jar

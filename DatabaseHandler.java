@@ -6,8 +6,7 @@ import java.util.List;
 
 public class DatabaseHandler {
 
-    private static final String DB_URL = "jdbc:sqlite:c:/Users/jaswa/Documents/Currency_Converter/Currency converter/currency_converter.db";
-
+    private static final String DB_URL ="jdbc:sqlite:currency_converter.db";
     static {
         try {
             Class.forName("org.sqlite.JDBC");

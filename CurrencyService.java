@@ -8,7 +8,7 @@ import java.util.Collections;
 import java.util.List;
 
 public class CurrencyService {
-    private static final String API_KEY = "9139b84f42fe19123faca2e1";
+    private static final String API_KEY = "fb5a3d2ec4a979cf5ef9d4fe";
     private static final String BASE_URL = "https://v6.exchangerate-api.com/v6/";
 
     public static String[] getAllCurrencies() throws Exception {
